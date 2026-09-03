@@ -14,7 +14,7 @@
     },
     {
       "rank": 2,
-      "name": "旅鸽",
+      "name": "厨师",
       "username": "",
       "title": "站台管理员",
       "points": 860,
@@ -26,6 +26,30 @@
     },
     {
       "rank": 3,
+      "name": "旅鸽",
+      "username": "",
+      "title": "站台管理员",
+      "points": 860,
+      "posts": 8,
+      "badge": "银羽信使",
+      "tier": "亚军",
+      "icon": "medal",
+      "approved": true
+    },
+    {
+      "rank": 4,
+      "name": "厨师",
+      "username": "",
+      "title": "站台管理员",
+      "points": 860,
+      "posts": 8,
+      "badge": "银羽信使",
+      "tier": "亚军",
+      "icon": "medal",
+      "approved": true
+    },
+    {
+      "rank": 5,
       "name": "灰烬",
       "username": "",
       "title": "炼金学徒",
@@ -37,7 +61,7 @@
       "approved": true
     },
     {
-      "rank": 4,
+      "rank": 6,
       "name": "北境旅人",
       "username": "",
       "title": "藏书客",
@@ -49,7 +73,7 @@
       "approved": true
     },
     {
-      "rank": 5,
+      "rank": 7,
       "name": "where0509",
       "username": "where0509",
       "title": "凯撒",
